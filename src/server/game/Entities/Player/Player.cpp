@@ -4690,11 +4690,23 @@ void Player::RepopAtGraveyard()
     // note: this can be called also when the player is alive
     // for example from WorldSession::HandleMovementOpcodes
 
-    AreaTableEntry const* zone = sAreaTableStore.LookupEntry(GetAreaId());
+    // the flag can be set on any area in the parent chain (e.g. only on the zone and not on its sub-areas)
+    bool noGhostOnRelease = false;
+    if (!IsAlive())
+    {
+        for (AreaTableEntry const* area = sAreaTableStore.LookupEntry(GetAreaId()); area; area = sAreaTableStore.LookupEntry(area->ParentAreaID))
+        {
+            if (area->GetFlags().HasFlag(AreaFlags::NoGhostOnRelease))
+            {
+                noGhostOnRelease = true;
+                break;
+            }
+        }
+    }
 
     bool shouldResurrect = false;
     // Such zones are considered unreachable as a ghost and the player must be automatically revived
-    if ((!IsAlive() && zone && zone->GetFlags().HasFlag(AreaFlags::NoGhostOnRelease)) || GetMap()->IsNonRaidDungeon() || GetMap()->IsRaid() || GetTransport() || GetPositionZ() < GetMap()->GetMinHeight(GetPhaseShift(), GetPositionX(), GetPositionY()))
+    if (noGhostOnRelease ||GetMap()->IsNonRaidDungeon() || GetMap()->IsRaid() || GetTransport() || GetPositionZ() < GetMap()->GetMinHeight(GetPhaseShift(), GetPositionX(), GetPositionY()))
     {
         shouldResurrect = true;
         SpawnCorpseBones();
