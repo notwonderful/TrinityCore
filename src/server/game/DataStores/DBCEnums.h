@@ -3060,23 +3060,29 @@ DEFINE_ENUM_FLAG(TraitTreeFlag);
 
 enum class UiMapFlag : int32
 {
-    None                    = 0,
-    NoHighlight             = 0x00000001,
-    ShowOverlays            = 0x00000002,
-    ShowTaxiNodes           = 0x00000004,
-    GarrisonMap             = 0x00000008,
-    FallbackToParentMap     = 0x00000010,
-    NoHighlightTexture      = 0x00000020,
-    ShowTaskObjectives      = 0x00000040,
-    NoWorldPositions        = 0x00000080,
-    HideArchaeologyDigs     = 0x00000100,
-    Deprecated              = 0x00000200,
-    HideIcons               = 0x00000400,
-    HideVignettes           = 0x00000800,
-    ForceAllOverlayExplored = 0x00001000,
-    FlightMapShowZoomOut    = 0x00002000,
-    FlightMapAutoZoom       = 0x00004000,
-    ForceOnNavbar           = 0x00008000
+    None                         = 0,
+    NoHighlight                  = 0x00000001,
+    ShowOverlays                 = 0x00000002,
+    ShowTaxiNodes                = 0x00000004,
+    GarrisonMap                  = 0x00000008,
+    FallbackToParentMap          = 0x00000010,
+    NoHighlightTexture           = 0x00000020,
+    ShowTaskObjectives           = 0x00000040,
+    NoWorldPositions             = 0x00000080,
+    HideArchaeologyDigs          = 0x00000100,
+    DoNotTranslateBranches       = 0x00000200,
+    HideIcons                    = 0x00000400,
+    HideVignettes                = 0x00000800,
+    ForceAllOverlayExplored      = 0x00001000,
+    FlightMapShowZoomOut         = 0x00002000,
+    FlightMapAutoZoom            = 0x00004000,
+    ForceOnNavbar                = 0x00008000,
+    AlwaysAllowUserWaypoints     = 0x00010000,
+    AlwaysAllowTaxiPathing       = 0x00020000,
+    ForceAllowMapLinks           = 0x00040000,
+    DoNotShowOnNavbar            = 0x00080000,
+    IsCityMap                    = 0x00100000,
+    IgnoreInTranslationsToParent = 0x00200000
 };
 
 DEFINE_ENUM_FLAG(UiMapFlag);
