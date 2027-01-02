@@ -2091,7 +2091,7 @@ TC_API_EXPORT EnumText EnumUtils<SpellAttr14>::ToString(SpellAttr14 value)
         case SPELL_ATTR14_UNK5: return { "SPELL_ATTR14_UNK5", "Unknown attribute 5@Attr14", "" };
         case SPELL_ATTR14_UNK6: return { "SPELL_ATTR14_UNK6", "Unknown attribute 6@Attr14", "" };
         case SPELL_ATTR14_UNK7: return { "SPELL_ATTR14_UNK7", "Unknown attribute 7@Attr14", "" };
-        case SPELL_ATTR14_UNK8: return { "SPELL_ATTR14_UNK8", "Unknown attribute 8@Attr14", "" };
+        case SPELL_ATTR14_PRIORITY_AURA: return { "SPELL_ATTR14_PRIORITY_AURA", "Priority Aura (client only)", "Returned by C_Spell.IsPriorityAura" };
         case SPELL_ATTR14_UNK9: return { "SPELL_ATTR14_UNK9", "Unknown attribute 9@Attr14", "" };
         case SPELL_ATTR14_UNK10: return { "SPELL_ATTR14_UNK10", "Unknown attribute 10@Attr14", "" };
         case SPELL_ATTR14_UNK11: return { "SPELL_ATTR14_UNK11", "Unknown attribute 11@Attr14", "" };
@@ -2135,7 +2135,7 @@ TC_API_EXPORT SpellAttr14 EnumUtils<SpellAttr14>::FromIndex(size_t index)
         case 5: return SPELL_ATTR14_UNK5;
         case 6: return SPELL_ATTR14_UNK6;
         case 7: return SPELL_ATTR14_UNK7;
-        case 8: return SPELL_ATTR14_UNK8;
+        case 8: return SPELL_ATTR14_PRIORITY_AURA;
         case 9: return SPELL_ATTR14_UNK9;
         case 10: return SPELL_ATTR14_UNK10;
         case 11: return SPELL_ATTR14_UNK11;
@@ -2176,7 +2176,7 @@ TC_API_EXPORT size_t EnumUtils<SpellAttr14>::ToIndex(SpellAttr14 value)
         case SPELL_ATTR14_UNK5: return 5;
         case SPELL_ATTR14_UNK6: return 6;
         case SPELL_ATTR14_UNK7: return 7;
-        case SPELL_ATTR14_UNK8: return 8;
+        case SPELL_ATTR14_PRIORITY_AURA: return 8;
         case SPELL_ATTR14_UNK9: return 9;
         case SPELL_ATTR14_UNK10: return 10;
         case SPELL_ATTR14_UNK11: return 11;
@@ -2223,7 +2223,7 @@ TC_API_EXPORT EnumText EnumUtils<SpellAttr15>::ToString(SpellAttr15 value)
         case SPELL_ATTR15_UNK8: return { "SPELL_ATTR15_UNK8", "Unknown attribute 8@Attr15", "" };
         case SPELL_ATTR15_UNK9: return { "SPELL_ATTR15_UNK9", "Unknown attribute 9@Attr15", "" };
         case SPELL_ATTR15_AURA_HAS_SEPARATE_STACK_DURATIONS: return { "SPELL_ATTR15_AURA_HAS_SEPARATE_STACK_DURATIONS", "Aura has separate stack durations", "" };
-        case SPELL_ATTR15_UNK11: return { "SPELL_ATTR15_UNK11", "Unknown attribute 11@Attr15", "" };
+        case SPELL_ATTR15_IMPORTANT: return { "SPELL_ATTR15_IMPORTANT", "Important (client only)", "Returned by C_Spell.IsSpellImportant" };
         case SPELL_ATTR15_UNK12: return { "SPELL_ATTR15_UNK12", "Unknown attribute 12@Attr15", "" };
         case SPELL_ATTR15_UNK13: return { "SPELL_ATTR15_UNK13", "Unknown attribute 13@Attr15", "" };
         case SPELL_ATTR15_UNK14: return { "SPELL_ATTR15_UNK14", "Unknown attribute 14@Attr15", "" };
@@ -2231,7 +2231,7 @@ TC_API_EXPORT EnumText EnumUtils<SpellAttr15>::ToString(SpellAttr15 value)
         case SPELL_ATTR15_UNK16: return { "SPELL_ATTR15_UNK16", "Unknown attribute 16@Attr15", "" };
         case SPELL_ATTR15_UNK17: return { "SPELL_ATTR15_UNK17", "Unknown attribute 17@Attr15", "" };
         case SPELL_ATTR15_UNK18: return { "SPELL_ATTR15_UNK18", "Unknown attribute 18@Attr15", "" };
-        case SPELL_ATTR15_UNK19: return { "SPELL_ATTR15_UNK19", "Unknown attribute 19@Attr15", "" };
+        case SPELL_ATTR15_EXTERNAL_DEFENSIVE: return { "SPELL_ATTR15_EXTERNAL_DEFENSIVE", "External Defensive (client only)", "Returned by C_Spell.IsExternalDefensive" };
         case SPELL_ATTR15_UNK20: return { "SPELL_ATTR15_UNK20", "Unknown attribute 20@Attr15", "" };
         case SPELL_ATTR15_UNK21: return { "SPELL_ATTR15_UNK21", "Unknown attribute 21@Attr15", "" };
         case SPELL_ATTR15_AVOIDABLE: return { "SPELL_ATTR15_AVOIDABLE", "Avoidable (client only)", "Damage is marked avoidable in client damage events" };
@@ -2267,7 +2267,7 @@ TC_API_EXPORT SpellAttr15 EnumUtils<SpellAttr15>::FromIndex(size_t index)
         case 8: return SPELL_ATTR15_UNK8;
         case 9: return SPELL_ATTR15_UNK9;
         case 10: return SPELL_ATTR15_AURA_HAS_SEPARATE_STACK_DURATIONS;
-        case 11: return SPELL_ATTR15_UNK11;
+        case 11: return SPELL_ATTR15_IMPORTANT;
         case 12: return SPELL_ATTR15_UNK12;
         case 13: return SPELL_ATTR15_UNK13;
         case 14: return SPELL_ATTR15_UNK14;
@@ -2275,7 +2275,7 @@ TC_API_EXPORT SpellAttr15 EnumUtils<SpellAttr15>::FromIndex(size_t index)
         case 16: return SPELL_ATTR15_UNK16;
         case 17: return SPELL_ATTR15_UNK17;
         case 18: return SPELL_ATTR15_UNK18;
-        case 19: return SPELL_ATTR15_UNK19;
+        case 19: return SPELL_ATTR15_EXTERNAL_DEFENSIVE;
         case 20: return SPELL_ATTR15_UNK20;
         case 21: return SPELL_ATTR15_UNK21;
         case 22: return SPELL_ATTR15_AVOIDABLE;
@@ -2308,7 +2308,7 @@ TC_API_EXPORT size_t EnumUtils<SpellAttr15>::ToIndex(SpellAttr15 value)
         case SPELL_ATTR15_UNK8: return 8;
         case SPELL_ATTR15_UNK9: return 9;
         case SPELL_ATTR15_AURA_HAS_SEPARATE_STACK_DURATIONS: return 10;
-        case SPELL_ATTR15_UNK11: return 11;
+        case SPELL_ATTR15_IMPORTANT: return 11;
         case SPELL_ATTR15_UNK12: return 12;
         case SPELL_ATTR15_UNK13: return 13;
         case SPELL_ATTR15_UNK14: return 14;
@@ -2316,7 +2316,7 @@ TC_API_EXPORT size_t EnumUtils<SpellAttr15>::ToIndex(SpellAttr15 value)
         case SPELL_ATTR15_UNK16: return 16;
         case SPELL_ATTR15_UNK17: return 17;
         case SPELL_ATTR15_UNK18: return 18;
-        case SPELL_ATTR15_UNK19: return 19;
+        case SPELL_ATTR15_EXTERNAL_DEFENSIVE: return 19;
         case SPELL_ATTR15_UNK20: return 20;
         case SPELL_ATTR15_UNK21: return 21;
         case SPELL_ATTR15_AVOIDABLE: return 22;
@@ -2341,7 +2341,7 @@ TC_API_EXPORT EnumText EnumUtils<SpellAttr16>::ToString(SpellAttr16 value)
 {
     switch (value)
     {
-        case SPELL_ATTR16_UNK0: return { "SPELL_ATTR16_UNK0", "Unknown attribute 0@Attr16", "" };
+        case SPELL_ATTR16_BIG_DEFENSIVE: return { "SPELL_ATTR16_BIG_DEFENSIVE", "Big Defensive (client only)", "Returned by C_UnitAuras.AuraIsBigDefensive" };
         case SPELL_ATTR16_DEADLY: return { "SPELL_ATTR16_DEADLY", "Deadly (client only)", "Damage is marked deadly in client damage events" };
         case SPELL_ATTR16_UNK2: return { "SPELL_ATTR16_UNK2", "Unknown attribute 2@Attr16", "" };
         case SPELL_ATTR16_UNK3: return { "SPELL_ATTR16_UNK3", "Unknown attribute 3@Attr16", "" };
@@ -2385,7 +2385,7 @@ TC_API_EXPORT SpellAttr16 EnumUtils<SpellAttr16>::FromIndex(size_t index)
 {
     switch (index)
     {
-        case 0: return SPELL_ATTR16_UNK0;
+        case 0: return SPELL_ATTR16_BIG_DEFENSIVE;
         case 1: return SPELL_ATTR16_DEADLY;
         case 2: return SPELL_ATTR16_UNK2;
         case 3: return SPELL_ATTR16_UNK3;
@@ -2426,7 +2426,7 @@ TC_API_EXPORT size_t EnumUtils<SpellAttr16>::ToIndex(SpellAttr16 value)
 {
     switch (value)
     {
-        case SPELL_ATTR16_UNK0: return 0;
+        case SPELL_ATTR16_BIG_DEFENSIVE: return 0;
         case SPELL_ATTR16_DEADLY: return 1;
         case SPELL_ATTR16_UNK2: return 2;
         case SPELL_ATTR16_UNK3: return 3;

@@ -959,7 +959,7 @@ enum SpellAttr14 : uint32
     SPELL_ATTR14_UNK5                            = 0x00000020, // TITLE Unknown attribute 5@Attr14
     SPELL_ATTR14_UNK6                            = 0x00000040, // TITLE Unknown attribute 6@Attr14
     SPELL_ATTR14_UNK7                            = 0x00000080, // TITLE Unknown attribute 7@Attr14
-    SPELL_ATTR14_UNK8                            = 0x00000100, // TITLE Unknown attribute 8@Attr14
+    SPELL_ATTR14_PRIORITY_AURA                   = 0x00000100, // TITLE Priority Aura (client only) DESCRIPTION Returned by C_Spell.IsPriorityAura
     SPELL_ATTR14_UNK9                            = 0x00000200, // TITLE Unknown attribute 9@Attr14
     SPELL_ATTR14_UNK10                           = 0x00000400, // TITLE Unknown attribute 10@Attr14
     SPELL_ATTR14_UNK11                           = 0x00000800, // TITLE Unknown attribute 11@Attr14
@@ -999,7 +999,7 @@ enum SpellAttr15 : uint32
     SPELL_ATTR15_UNK8                            = 0x00000100, // TITLE Unknown attribute 8@Attr15
     SPELL_ATTR15_UNK9                            = 0x00000200, // TITLE Unknown attribute 9@Attr15
     SPELL_ATTR15_AURA_HAS_SEPARATE_STACK_DURATIONS                  = 0x00000400, // TITLE Aura has separate stack durations
-    SPELL_ATTR15_UNK11                           = 0x00000800, // TITLE Unknown attribute 11@Attr15
+    SPELL_ATTR15_IMPORTANT                       = 0x00000800, // TITLE Important (client only) DESCRIPTION Returned by C_Spell.IsSpellImportant
     SPELL_ATTR15_UNK12                           = 0x00001000, // TITLE Unknown attribute 12@Attr15
     SPELL_ATTR15_UNK13                           = 0x00002000, // TITLE Unknown attribute 13@Attr15
     SPELL_ATTR15_UNK14                           = 0x00004000, // TITLE Unknown attribute 14@Attr15
@@ -1007,7 +1007,7 @@ enum SpellAttr15 : uint32
     SPELL_ATTR15_UNK16                           = 0x00010000, // TITLE Unknown attribute 16@Attr15
     SPELL_ATTR15_UNK17                           = 0x00020000, // TITLE Unknown attribute 17@Attr15
     SPELL_ATTR15_UNK18                           = 0x00040000, // TITLE Unknown attribute 18@Attr15
-    SPELL_ATTR15_UNK19                           = 0x00080000, // TITLE Unknown attribute 19@Attr15
+    SPELL_ATTR15_EXTERNAL_DEFENSIVE              = 0x00080000, // TITLE External Defensive (client only) DESCRIPTION Returned by C_Spell.IsExternalDefensive
     SPELL_ATTR15_UNK20                           = 0x00100000, // TITLE Unknown attribute 20@Attr15
     SPELL_ATTR15_UNK21                           = 0x00200000, // TITLE Unknown attribute 21@Attr15
     SPELL_ATTR15_AVOIDABLE                                          = 0x00400000, // TITLE Avoidable (client only) DESCRIPTION Damage is marked avoidable in client damage events
@@ -1025,7 +1025,7 @@ enum SpellAttr15 : uint32
 // EnumUtils: DESCRIBE THIS
 enum SpellAttr16 : uint32
 {
-    SPELL_ATTR16_UNK0                            = 0x00000001, // TITLE Unknown attribute 0@Attr16
+    SPELL_ATTR16_BIG_DEFENSIVE                   = 0x00000001, // TITLE Big Defensive (client only) DESCRIPTION Returned by C_UnitAuras.AuraIsBigDefensive
     SPELL_ATTR16_DEADLY                                             = 0x00000002, // TITLE Deadly (client only) DESCRIPTION Damage is marked deadly in client damage events
     SPELL_ATTR16_UNK2                            = 0x00000004, // TITLE Unknown attribute 2@Attr16
     SPELL_ATTR16_UNK3                            = 0x00000008, // TITLE Unknown attribute 3@Attr16
